@@ -2,6 +2,8 @@
 
 2. The survey will not open until the opening date.
 
+3. The survey will not be modified after the closing date.
+
 3. The result will always be visible even at the end of the closing date.
 
 4. The number of the survey responses are unlimited.
