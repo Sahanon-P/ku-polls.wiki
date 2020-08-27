@@ -6,7 +6,7 @@ There are applications for this on the Internet, such as Google Forms and Survey
 Google Forms is clumsy and often does not allow a visitor to view and edit a previous submission, and no automatic way to set a start and end date.
 
 SurveyMonkey has limits on free forms, including the number of survey items and number of responses.
--
+
 
 [[Vision Statement]]
 
