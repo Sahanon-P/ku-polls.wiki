@@ -1,11 +1,15 @@
-1. Survey choices can be add or modified.
+1. the survey choices can be modified
 
-2. Option for specific date range for survey.
+2. the survey will not open until the opening date.
 
-3. The result will always visible.
+3. The result will always be visible even at the end of the closing date.
 
-4. The number of the survey response and items will be unlimited.
+4. The number of the survey responses are unlimited.
 
-5. Nice and clean UI for user.
+5. The number of the survey items are unlimited.
+
+6. Nice and clean UI for user.
+
+7. Can set the date range for survey.
 
  
