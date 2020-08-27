@@ -1,6 +1,6 @@
-1. the survey choices can be modified
+1. The survey choices can be modified
 
-2. the survey will not open until the opening date.
+2. The survey will not open until the opening date.
 
 3. The result will always be visible even at the end of the closing date.
 
