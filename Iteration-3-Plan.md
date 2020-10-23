@@ -1,11 +1,11 @@
-# Goals
+## Goal
 -TBA
 
-# Features
+## Features
 -TBA
 
-# Acceptance Criteria
+## Acceptance Criteria
 -TBA
 
-# Retrospective
+## Retrospective
 -TBA
